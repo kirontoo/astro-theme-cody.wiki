@@ -15,10 +15,19 @@ export const DEFAULT_LANG = SUPPORTED_LANGUAGES.en as SupportedLanguage;
 Then open the `astro.config.mjs` file and update `defaultLocale` and  `locales` under `i18n`. They should match the languages you defined in `src/consts.ts`
 
 ```javascript
- i18n: {
+export default defineConfig({
+  // ... 
+
+  i18n: {
+    // default language
     defaultLocale: "en",
+
+    // supported languages
     locales: ["en", "es"]
   },
+
+  // ...
+});
 ```
 
 ## Content Management
